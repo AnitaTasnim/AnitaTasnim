@@ -1,98 +1,28 @@
-<h1 align="center"><b>👋 Hi, I'm Anita Tasnim </b><img src="[https://giphy.com/gifs/transparent-hvRJCLFzcasrR4ia7z?utm_source=media-link&utm_medium=landing&utm_campaign=Media%20Links&utm_term=]" width="100"></h1>
-<!--  -->
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Assalamu+Alaikum+Warahmatullah..;++;Passionate+Researcher+and+ML+Enthusiast,;Pursuing+ICT+BSc+Engineering,;Focused+on+Graph+Neural+Networks,;.Open+to+ML+and+Bioinformatics+Collaborations."></a>
-</p>
+# Anita Tasnim
 
-<br>
+**Machine learning engineer: computer vision, graph neural networks, biomedical ML**
 
-## <picture><img src="https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/about_me.gif" width="50px"></picture> **About me**
+ICT Engineering graduate based in Dhaka, Bangladesh. I build and evaluate deep learning models in PyTorch, and my research is about whether those models hold up under attack, noise and new data.
 
+[LinkedIn](https://www.linkedin.com/in/anitatasnim/) · [Kaggle](https://www.kaggle.com/anitatasnim) · [ORCID](https://orcid.org/0000-0002-6985-6849) · [Email](mailto:anitaiu.ict@gmail.com)
 
-<br>
+## Selected work
 
--  A passionate researcher and ML enthusiast
--  degree in ICT BSc Engineering at Islamic University Bangladesh
--  Research interests include Object Detection, pose estimation, autonomous vehicle, graph neural networks, computer vision, image processing, and NLP
--  Open to collaborating with fellow researchers and developers on ML and Deep learning projects
--  🧠 AI & ML Researcher | ICT BSc Student 🎓 | 🇧🇩 Bangladeshi
--  🌱 Exploring the fascinating realms of AI, ML, and Bioinformatics.
--  💡 Passionate about, Computer Vision, and Image Processing.
--  🚀 On a mission to bridge technology and life sciences through AI solutions.
--  📖 Eager to dive into Natural Language Processing (NLP).
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Hand raise detection](https://github.com/AnitaTasnim/waiter-calling-project-) | Finds raised hands in video and reports which desk is calling; tested CLI and HTTP API | YOLOv8 Pose, FastAPI, Docker |
+| [GNN attack model](https://github.com/AnitaTasnim/GNN_attack_model) | Structural attacks on graph neural networks, compared with FGA and random baselines on Cora | PyTorch Geometric, DeepRobust |
+| [NSCLC](https://github.com/AnitaTasnim/NSCLC) | Lung cancer classification from RNA expression: 633 samples, 28,089 genes | scikit-learn, CatBoost, XGBoost |
+| [YOLO object detection](https://github.com/AnitaTasnim/YOLO---Object-detection) | Training and debugging a PyTorch YOLOv8 pipeline on COCO subsets | PyTorch |
+| [Customer churn](https://github.com/AnitaTasnim/Mentorness-ML-internship) | Telecom churn prediction across six classifiers | scikit-learn, CatBoost |
 
-Personal Links:
+## Research
 
-- **LinkedIn**: [LinkedIn Profile](https://linkedin.com/in/anita-tasnim)
-- **Kaggle**: [Kaggle Profile](https://kaggle.com/anita-tasnim)
-- **Facebook**: [Facebook Profile](https://fb.com/proma102367)
-- **YouTube**: [YouTube Channel](https://www.youtube.com/c/anita-tasnim)
-- **Codeforces**: [Codeforces Profile](https://codeforces.com/profile/12anitatasnim)
+- *Driver-Adaptive Probabilistic Gap Acceptance for Left-Turn Assistance at Unsignalized Intersections*, ICCA 2026 (accepted)
+- *A Cloud-Integrated AIoT System for Automated Small-Scale Aquaculture Toward Urban Food Security*, IEEE RAAICON 2026 (accepted)
+- Journal article in [Engineering, Technology & Applied Science Research](https://etasr.com/article/view/18748) (fourth author)
+- Peer reviewer for *Computational Biology and Chemistry* (Elsevier)
 
-**Languages and Tools**:
+## Tools
 
-- **Python**: Skilled in Python, a widely-used programming language for machine learning and data analysis.
-- **PyTorch**: Familiar with PyTorch, a deep learning framework.
-- **TensorFlow**: Familiar with TensorFlow, another popular deep learning framework.
-- **OpenCV**: Uses OpenCV, an open-source computer vision library, in projects.
-- **Seaborn**: Proficient in Seaborn, a data visualization library.
-- **Matlab**: Familiar with Matlab, a numerical computing environment.
-
-GitHub Stats:
-
-<p align="left">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=anitatasnim&show_icons=true&locale=en&layout=compact" alt="anitatasnim" />
-</p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=anitatasnim&show_icons=true&locale=en" alt="anitatasnim" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anitatasnim&" alt="anitatasnim" /></p>
-
-<ul>
-
-<li>
-<a href="https://linkedin.com/in/anita-tasnim" target="_blank">
-<img src="https://img.shields.io/badge/linkedin%3A%20Anita%20Tasnim-%2300acee.svg?color=405DE6&style=for-the-badge&logo=linkedin&logoColor=white" alt=linkedin style="margin-bottom: 5px;"/>
-</a>
-</li>
-
-<li>
-<a href="https://kaggle.com/anita-tasnim" target="_blank">
-<img src="https://img.shields.io/badge/kaggle%3A%20Anita%20Tasnim-%2300acee.svg?color=20BEFF&style=for-the-badge&logo=kaggle&logoColor=white" alt=kaggle style="margin-bottom: 5px;"/>
-</a>
-</li>
-
-<li>
-<a href="https://fb.com/proma102367" target="_blank">
-<img src="https://img.shields.io/badge/facebook%3A%20Anita%20Tasnim-%2300acee.svg?color=1877F2&style=for-the-badge&logo=facebook&logoColor=white" alt=facebook style="margin-bottom: 5px;"/>
-</a>
-</li>
-
-<li>
-<a href="https://www.youtube.com/c/anita-tasnim" target="_blank">
-<img src="https://img.shields.io/badge/youtube%3A%20Anita%20Tasnim-%2300acee.svg?color=FF0000&style=for-the-badge&logo=youtube&logoColor=white" alt=youtube style="margin-bottom: 5px;"/>
-</a>
-</li>
-
-<li>
-<a href="https://codeforces.com/profile/12anitatasnim" target="_blank">
-<img src="https://img.shields.io/badge/codeforces%3A%2012anitatasnim-%2300acee.svg?color=1F8ACB&style=for-the-badge&logo=codeforces&logoColor=white" alt=codeforces style="margin-bottom: 5px;"/>
-</a>
-</li>
-</ul>
-
-</div>
-
-<br>
-
-<div align='center'>
-
-## <b>السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ...✨</b>
-
-</div>
-
----
-
-Credit: [Abdul Khalid](https://github.com/0xabdulkhalid)
-
-
+Python, PyTorch, PyTorch Geometric, TensorFlow, scikit-learn, OpenCV, FastAPI, Docker, Git
