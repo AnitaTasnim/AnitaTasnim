@@ -10,13 +10,14 @@ ICT Engineering graduate based in Dhaka, Bangladesh. I build and evaluate deep l
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [Hand raise detection](https://github.com/AnitaTasnim/waiter-calling-project-) | Finds raised hands in video and reports which desk is calling; tested CLI and HTTP API | YOLOv8 Pose, FastAPI, Docker |
+| [DeskCall](https://github.com/AnitaTasnim/waiter-calling-project-) | Raise a hand at your desk and office support sees which desk is calling | YOLOv8 Pose, FastAPI, Docker |
+| [LineCheck](https://github.com/AnitaTasnim/Industrial-Defect-Detection) | Factory inspection that learns from good parts only | ONNX Runtime, PatchCore, FastAPI |
+| [Retain](https://github.com/AnitaTasnim/Mentorness-ML-internship) | E-commerce churn prediction that ranks customers by money at risk | DuckDB, scikit-learn, FastAPI |
 | [Cutout](https://github.com/AnitaTasnim/image-background-removal_with-deployment) | Background removal that flags its own doubtful results | ONNX Runtime, FastAPI, Docker |
 | [DocChat](https://github.com/AnitaTasnim/Dr_Ambedkar_RAG) | Document chatbot that shows a source for every answer | RAG, FastAPI, Docker |
 | [GNN attack model](https://github.com/AnitaTasnim/GNN_attack_model) | Structural attacks on graph neural networks, compared with FGA and random baselines on Cora | PyTorch Geometric, DeepRobust |
 | [NSCLC](https://github.com/AnitaTasnim/NSCLC) | Lung cancer classification from RNA expression: 633 samples, 28,089 genes | scikit-learn, CatBoost, XGBoost |
 | [YOLO object detection](https://github.com/AnitaTasnim/YOLO---Object-detection) | Training and debugging a PyTorch YOLOv8 pipeline on COCO subsets | PyTorch |
-| [Customer churn](https://github.com/AnitaTasnim/Mentorness-ML-internship) | Telecom churn prediction across six classifiers | scikit-learn, CatBoost |
 
 ## Research
 
