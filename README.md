@@ -8,7 +8,7 @@ ICT Engineering graduate based in Dhaka, Bangladesh. I build and evaluate deep l
 
 ## Selected work
 
-| Project | Started | What it does | Stack |
+| Project | Repository since | What it does | Stack |
 | --- | --- | --- | --- |
 | [DeskCall](https://github.com/AnitaTasnim/waiter-calling-project-) | 2025 | Raise a hand at your desk and office support sees which desk is calling | YOLOv8 Pose, FastAPI, Docker |
 | [LineCheck](https://github.com/AnitaTasnim/Industrial-Defect-Detection) | 2025 | Factory inspection that learns from good parts only | ONNX Runtime, PatchCore, FastAPI |
