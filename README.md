@@ -8,16 +8,17 @@ ICT Engineering graduate based in Dhaka, Bangladesh. I build and evaluate deep l
 
 ## Selected work
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [DeskCall](https://github.com/AnitaTasnim/waiter-calling-project-) | Raise a hand at your desk and office support sees which desk is calling | YOLOv8 Pose, FastAPI, Docker |
-| [LineCheck](https://github.com/AnitaTasnim/Industrial-Defect-Detection) | Factory inspection that learns from good parts only | ONNX Runtime, PatchCore, FastAPI |
-| [Retain](https://github.com/AnitaTasnim/Mentorness-ML-internship) | E-commerce churn prediction that ranks customers by money at risk | DuckDB, scikit-learn, FastAPI |
-| [Cutout](https://github.com/AnitaTasnim/image-background-removal_with-deployment) | Background removal that flags its own doubtful results | ONNX Runtime, FastAPI, Docker |
-| [DocChat](https://github.com/AnitaTasnim/Dr_Ambedkar_RAG) | Document chatbot that shows a source for every answer | RAG, FastAPI, Docker |
-| [GNN attack model](https://github.com/AnitaTasnim/GNN_attack_model) | Structural attacks on graph neural networks, compared with FGA and random baselines on Cora | PyTorch Geometric, DeepRobust |
-| [NSCLC](https://github.com/AnitaTasnim/NSCLC) | Lung cancer classification from RNA expression: 633 samples, 28,089 genes | scikit-learn, CatBoost, XGBoost |
-| [YOLO object detection](https://github.com/AnitaTasnim/YOLO---Object-detection) | Training and debugging a PyTorch YOLOv8 pipeline on COCO subsets | PyTorch |
+| Project | Started | What it does | Stack |
+| --- | --- | --- | --- |
+| [DeskCall](https://github.com/AnitaTasnim/waiter-calling-project-) | 2025 | Raise a hand at your desk and office support sees which desk is calling | YOLOv8 Pose, FastAPI, Docker |
+| [LineCheck](https://github.com/AnitaTasnim/Industrial-Defect-Detection) | 2025 | Factory inspection that learns from good parts only | ONNX Runtime, PatchCore, FastAPI |
+| [Retain](https://github.com/AnitaTasnim/Mentorness-ML-internship) | 2024 | E-commerce churn prediction that ranks customers by money at risk | DuckDB, scikit-learn, FastAPI |
+| [Mati](https://github.com/AnitaTasnim/crop) | 2026 | Crop advice in Bangla and English that says when it is not sure | scikit-learn, FastAPI, Docker |
+| [Cutout](https://github.com/AnitaTasnim/image-background-removal_with-deployment) | 2025 | Background removal that flags its own doubtful results | ONNX Runtime, FastAPI, Docker |
+| [DocChat](https://github.com/AnitaTasnim/Dr_Ambedkar_RAG) | 2025 | Document chatbot that shows a source for every answer | RAG, FastAPI, Docker |
+| [GNN attack model](https://github.com/AnitaTasnim/GNN_attack_model) | 2023 | Structural attacks on graph neural networks, compared with FGA and random baselines on Cora | PyTorch Geometric, DeepRobust |
+| [NSCLC](https://github.com/AnitaTasnim/NSCLC) | 2023 | Lung cancer classification from RNA expression: 633 samples, 28,089 genes | scikit-learn, CatBoost, XGBoost |
+| [YOLO object detection](https://github.com/AnitaTasnim/YOLO---Object-detection) | 2025 | Training and debugging a PyTorch YOLOv8 pipeline on COCO subsets | PyTorch |
 
 ## Research
 
